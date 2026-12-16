@@ -40,7 +40,7 @@ _______________|_____________________________|_________________|
 -Categorie     |          regroupe           |     Plante      |
 -Fournisseur   |           fournit           |     Plante      |
 -Client        |            passe            |     Commande    |
--Commande      |           contien           |     Plante      |
+-Commande      |           contient          |     Plante      |
 _______________|_____________________________|_________________|
 
 # .5 Les relations et les cardinalités
@@ -60,5 +60,21 @@ _______________________________________________
 | Fournisseur - Plante | prix_achat              |
 | Commande - Plante    | quantite, prix_unitaire |
 |______________________|_________________________|
+ 
+# .7 Modèle des tables
 
+- Categorie (id PK, nom)
+- Plante (id PK, nom, prix_vente, stock, seuil_alerte, categorie_id FK)
+- Fournisseur (id PK, nom, ville, telephone)
+- Client (id PK, nom, ville, telephone, email)
+- Commande (id PK, date, statut, client_id FK)
+- Fournisseur_Plante (fournisseur_id PK FK, plante_id PK FK, prix_achat)
+- Commande_Plante (commande_id PK FK, plante_id PK FK, quantite, prix_unitaire)
 
+# .8 Vérification de la normalisation
+
+- 1FN : Chaque cellule contient une seule valeur.
+- 2FN : Chaque attribut non-clé dépend de toute la clé primaire.
+- 3FN : Chaque attribut non-clé dépend de la clé et non d'un autre attribut non-clé.
+
+Les 7 tables respectent les trois formes normales.
