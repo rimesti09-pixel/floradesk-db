@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram id="C5RBs43oDa-KdzZeNtuy" name="Page-1">
-    <mxGraphModel dx="326" dy="444" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="873" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="WIyWlLk6GJQsqaUBKTNV-0" />
         <mxCell id="WIyWlLk6GJQsqaUBKTNV-1" parent="WIyWlLk6GJQsqaUBKTNV-0" />
@@ -152,7 +152,7 @@
           <mxGeometry height="90" width="160" y="40" as="geometry" />
         </mxCell>
         <mxCell id="sMPKV5wqvkP8YTAqy_e5-83" parent="WIyWlLk6GJQsqaUBKTNV-1" style="swimlane;swimlaneCorners=1;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;strokeColor=#D5DAE1;fontColor=#1B1F24;fillColor=#F7F8FA;" value="Commande-Plante" vertex="1">
-          <mxGeometry height="130" width="160" x="450" y="260" as="geometry">
+          <mxGeometry height="130" width="160" x="430" y="330" as="geometry">
             <mxRectangle height="40" width="80" x="280" y="400" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
