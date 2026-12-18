@@ -78,3 +78,57 @@ _______________________________________________
 - 3FN : Chaque attribut non-clé dépend de la clé et non d'un autre attribut non-clé.
 
 Les 7 tables respectent les trois formes normales.
+
+
+
+# .9 Diagramme ERD
+
+![ERD FloraDesk](docs/erd.png)
+
+# .10 Choix de conception
+
+- Les clés primaires pour identifier chaque élément.
+- Les clés étrangères pour relier les tables.
+- Les tables de liaison pour les relations N-N.
+- Les contraintes pour éviter les données incorrectes.
+- Le prix unitaire pour garder le prix au moment de la commande.
+
+# .11 Les données
+
+- 5 catégories
+- 15 plantes
+- 4 fournisseurs
+- 8 clients
+- 10 commandes
+
+# .12 Installation
+
+Démarrer Docker :
+
+```bash
+docker compose up -d
+```
+
+Créer les tables :
+
+```bash
+docker compose exec db sh -c "mysql -uroot -proot floradesk < /projet/schema.sql"
+```
+
+Ajouter les données :
+
+```bash
+docker compose exec db sh -c "mysql -uroot -proot floradesk < /projet/data.sql"
+```
+
+Exécuter les requêtes :
+
+```bash
+docker compose exec db sh -c "mysql -uroot -proot floradesk < /projet/requetes.sql"
+```
+
+phpMyAdmin : http://localhost:8080
+
+# .13 Les tests
+
+Les 15 requêtes SQL fonctionnent sans erreur.
